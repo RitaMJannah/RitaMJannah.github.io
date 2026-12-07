@@ -1,5 +1,5 @@
 # SERIAL Cerita AI tentangku (310) “Meeting Pertama, Korban Pertama”
-![cerita AI](images/9476924E-D051-4649-AA00-035858FBD506.png)
+![cerita AI](images/E297174D-7D32-45C2-A012-B37433077E23.png)
 *Cerita AI tentangku (Pic: Rita Mf Jannah & ChatGPT).*
 
 <br><br>
