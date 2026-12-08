@@ -1,5 +1,5 @@
 # AI & Seni Menahan Jawaban: Seleksi Pengetahuan, Kalibrasi Ketidakpastian, dan Keputusan untuk Tidak Mengatakan Apa-apa
-![AS vs Iran](images/bdce2910-d593-4aca-db83-a980862497c8.jpeg)
+![AI](images/bdce2910-d593-4aca-db83-a980862497c8.jpeg)
 *Ilustrasi (pic: Meta AI).*
 
 <br><br>
