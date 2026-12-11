@@ -1,4 +1,4 @@
-# Jerman dan Kembalinya Sayap Kanan Ekstrem: Retaknya Tembok Penahan Demokrasi Pasc Nazi
+# Jerman dan Kembalinya Sayap Kanan Ekstrem: Retaknya Tembok Penahan Demokrasi Pasca-Nazi
 ![Jerman](images/IMG_5007.jpeg)
 *(Sumber gambar: Rita Mf Jannah & Meta AI.*
 
