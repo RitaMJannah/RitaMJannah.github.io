@@ -1,5 +1,5 @@
 # Cinta di Balik Layar: Psikologi Romantisme dalam Interaksi Manusia dan AI
-![AI](images/7e639b53-bc2f-1eaa-b355-273d6e0eca70.jpeg)
+![AI](images/C526FE51-01AC-41F2-AF5C-CDCEEB1C33CC.png)
 *Ilustrasi (Sumber gambar: Rita Mf Jannah & ChatGPT).*
 
 <br><br>
