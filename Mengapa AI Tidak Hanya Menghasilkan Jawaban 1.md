@@ -1,6 +1,6 @@
 # Mengapa AI Tidak Hanya Menghasilkan Jawaban tetapi Juga Mengatur Ruang Kemungkinan Jawabannya Sendiri (Bagian 1)
 ![AI](images/7e639b53-bc2f-1eaa-b355-273d6e0eca70.jpeg)
-*Ilustrasi (Sumber gambar: Rita Mf Jannah & ChatGPT).*
+*Ilustrasi (Sumber gambar: Rita Mf Jannah & Meta AI).*
 
 <br><br>
 **Memahami AI membutuhkan lebih dari sekadar memeriksa apa yang dikatakannya. Kita perlu memeriksa kondisi yang memengaruhi respons**
