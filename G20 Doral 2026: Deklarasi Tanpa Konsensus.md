@@ -1,5 +1,5 @@
 # G20 Doral 2026: Deklarasi Tanpa Konsensus, Diplomasi yang Terbelah, dan Bisnis di Balik Panggung Kekuasaan
-![G20 Doral ](images/IMG_5061.png)
+![G20 Doral ](images/IMG_5061.jpeg)
 *Ilustrasi (Sumber gambar: Rita Mf Jannah & ChatGPT).*
 
 <br><br>
