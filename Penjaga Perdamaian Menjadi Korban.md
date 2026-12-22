@@ -1,6 +1,6 @@
 # Penjaga Perdamaian Menjadi Korban: Empat Personel PBB Tewas akibat Tembakan Israel di Suriah
 ![Penjaga perdamaian jadi korban](images/IMG_5070.jpeg)
-*(Sumber gambar: Rita Mf Jannah & ChatGPT.*
+*(Sumber gambar: Rita Mf Jannah & ChatGPT)*
 
 <br><br>
 ***Empat penjaga perdamaian Nepal itu bukan korban yang boleh menghilang di antara berita perang berikutnya. Mereka berhak mendapatkan kebenaran, penyelidikan yang independen, dan keadilan***
