@@ -1,5 +1,5 @@
 # Kongres AS 2026: Chip AI Dikunci, China Dibatasi, dan Nvidia Masuk Pusaran Politik Keamanan
-![kongres AS](images/IMG_4824.jpeg)
+![kongres AS](images/849a0add-8863-704b-d934-ca07243d0694.jpeg)
 *(Sumber gambar: Rita Mf Jannah & Meta AI)*
 
 <br><br>
