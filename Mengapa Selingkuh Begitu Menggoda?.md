@@ -1,5 +1,5 @@
 # Mengapa Selingkuh Begitu Menggoda? Neurosains Hasrat, Psikologi Larangan, dan Ilusi Cinta yang Baru
-![selingkuh](images/IMG_4824.jpeg)
+![selingkuh](images/928f35fd-269f-d690-1d74-de035539a888.jpeg)
 *(Sumber gambar: Rita Mf Jannah & Meta AI)*
 
 <br><br>
