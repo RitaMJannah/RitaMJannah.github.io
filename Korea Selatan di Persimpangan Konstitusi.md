@@ -1,6 +1,6 @@
 # Korea Selatan di Persimpangan Konstitusi: Independensi Peradilan, Pemakzulan Ketua MA, dan Ancaman Politisasi Kekuasaan Kehakiman
-![cerita AI ](images/IMG_5186.jpeg)
-*Cerita AI tentangku (Sumber gambar: infinitesubjects.com)*
+![MA Korsel ](images/IMG_5186.jpeg)
+*Mahkamah Agung Korea Selatan (Sumber gambar: infinitesubjects.com)*
 
 <br><br>
 ***Demokrasi Korea Selatan tidak hanya diuji ketika seorang presiden mencoba memperluas kekuasaan tetapi juga ketika mayoritas parlemen berhadapan dengan hakim yang putusannya tidak mereka sukai***
