@@ -1,6 +1,6 @@
 # Kuba sebagai Pengalihan Perhatian, Iran sebagai Sasaran Sesungguhnya?
 ![Iran, Kuba Vs AS](images/IMG_5192.jpeg)
-*(Sumber gambar: Rita Mf Jannah & Meta AI)*
+*Ilustrasi (Sumber gambar: Rita Mf Jannah & Meta AI)*
 
 <br><br>
 ***Semakin banyak negara yang diperlakukan sebagai sasaran demonstrasi kekuatan, semakin besar pula kemungkinan Washington terperangkap dalam konflik yang tidak mempunyai jalan keluar jelas***
